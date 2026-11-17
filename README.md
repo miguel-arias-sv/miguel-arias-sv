@@ -1,28 +1,46 @@
 # Miguel Arias
 📈 Interdisciplinary data enthusiast, specialist with experience in economic analysis, government policy, and applied social research. 
 
-🆕 **New GitHub profile – curating and uploading selected repositories.**  
-Stay tuned for projects, might be uploading educational material in english and spanish.
+🆕 Curating and uploading selected repositories. I might also upload educational material in English and Spanish.
 
 - 🔭 Data-driven professional with a passion for using technology to create fairer societies. 
 - 🌱 Interested in AI applications to community problems
+
+---
+## 📌 Featured academic work
+
+**[coincidence-Shapley-serial](https://github.com/christiantrudeau/coincidence-Shapley-serial)**: replication package for the numerical study in *"On the (non-)coincidence of the serial and Shapley solutions in multi-server queueing and scheduling problems"*, by Sreoshi Banerjee and Christian Trudeau.
+As research assistant at the University of Windsor, I prepared, tested and documented it:
+- 78,480 simulated scheduling problems, with an exact dynamic program for the Shapley value
+- Automated checks on Windows, macOS and Linux
+- Double-click launchers and a Colab notebook, so anyone can reproduce the results without setting up Python
+
+---
+## 🧰 Featured projects
+
+- **[BetterMarkItDown](https://github.com/miguel-arias-sv/BetterMarkItDown)**: turns scanned and image-heavy PDFs (textbooks, papers, lecture notes) into Markdown, with a vision model reading the pages that have no usable text. It has a Windows installer, works with Gemini or with small local models, and checks the computer's memory before loading one. Testing it on an 8 GB Mac showed which local models a small computer can really run.
+- **[cappy-buddy-ai](https://github.com/miguel-arias-sv/cappy-buddy-ai)**: a tiny pixel capybara that floats on the desktop and shows what your AI agents are doing, even when they go quiet. Written in Rust, built first for Windows and then for macOS.
+
 ---
 ## 🛠️ Skills
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/colebemis/feather/master/icons/terminal.svg" alt="Claude Code" width="40" height="40" style="filter: invert(39%) sepia(21%) saturate(1212%) hue-rotate(341deg) brightness(94%) contrast(89%);"/>
+  <img src="assets/claude-code.svg" alt="Claude Code" title="Claude Code" width="40" height="40"/>
 </p>
 
-These days, I explore Claude Code and the world of possibilities it opens, alongside Gemini API calls and local models found in Hugging face. Lately interacting with Qwen2.5-7B-Instruct-OpenVINO-INT4.
-
-I usually work with Python, R and SQL but have tried Javascript and the basics on the famous Harvard CS50 course
+I usually work with Python, R and SQL. I have also used JavaScript across Google products (Apps Script, Google Earth Engine and Google Cloud Platform), and learned the basics in Harvard's CS50.
 - **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, sqlalchemy, transformers, nltk
 - **R**: tidyverse, caret, forecast, lubridate, shiny, ggplot2, tidymodels, randomforest, torch, tidytext
-- **JavaScript**: Google Charts, Plotly.js, Google Sheets API, Firebase
+- **JavaScript**: Google Apps Script, Google Earth Engine, Google Charts, Plotly.js, Google Sheets API, Firebase
 
-I was trained on statistical analysis, from time series analysis to panel data. Having tried PCA, KNN, Random Forest and other ML applications in econometrics, environmental sciences and public health.
+These days I build with Claude Code, alongside Gemini API calls and local models from Hugging Face, and test what I make on both Windows and macOS: what installs cleanly, what a small computer can run, and what each system needs to behave the same way.
+
+### 📊 Quantitative methods
+Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My MA in Economics added the theory behind the tools:
+- **Applied econometrics**: the linear regression model, its inference and diagnostics, prediction and goodness of fit, indicator variables and heteroskedasticity
+- **Financial econometrics**: ARMA modelling and forecasting, logit and probit models, maximum likelihood, and quantile regression, to look beyond the average effect
 
 ---
 ## 🎓 Education
@@ -36,9 +54,9 @@ I was trained on statistical analysis, from time series analysis to panel data. 
 - Google Associate Cloud Engineer [Expires: Sep 17, 2029]
 
 ---
-
-
 ## 📫 Contact
 - ✉️ Email: miguel.arias.data@gmail.com
-- 🔗 [LinkedIn](https://linkedin.com/in/miguelgarias95)
-- 🔗 [Credly](https://www.credly.com/users/miguel-geovanny-arias-rodas/badges/credly)
+- 🔗 [LinkedIn](https://linkedin.com/in/miguelgarias95): an organized record of my experience
+- 🔗 [Credly](https://www.credly.com/users/miguel-geovanny-arias-rodas/badges/credly): my Google Cloud certifications
+- 🔗 [ORCID](https://orcid.org/0000-0001-5346-0770): my academic research
+- 🔗 [Instagram](https://www.instagram.com/datawithmiguel): my professional account, in English
