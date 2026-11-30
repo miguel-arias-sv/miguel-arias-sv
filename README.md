@@ -15,6 +15,11 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 - Automated checks on Windows, macOS and Linux
 - Double-click launchers and a Colab notebook, so anyone can reproduce the results without setting up Python
 
+**[rbc-model-r](https://github.com/miguel-arias-sv/rbc-model-r)**: a real business cycle model of the economy, solved by hand in R, from my graduate coursework in Economics ([website](https://miguel-arias-sv.github.io/rbc-model-r/) · [run it in Colab](https://colab.research.google.com/github/miguel-arias-sv/rbc-model-r/blob/main/notebook/rbc_model.ipynb)):
+- Log-linearized and solved with the method of undetermined coefficients in base R, with no packages; a second method (Blanchard-Kahn) gives the same answer to 15 digits
+- How output, consumption, investment, hours and capital respond to a technology shock, and the business-cycle statistics the model produces
+- A page that maps each step to the MATLAB/Dynare workflow, a Quarto website, and automated checks on Windows, macOS and Linux
+
 ---
 ## 🧰 Featured projects
 
@@ -32,7 +37,7 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 
 I usually work with Python, R and SQL. I have also used JavaScript across Google products (Apps Script, Google Earth Engine and Google Cloud Platform), and learned the basics in Harvard's CS50.
 - **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, sqlalchemy, transformers, nltk
-- **R**: tidyverse, caret, forecast, lubridate, shiny, ggplot2, tidymodels, randomforest, torch, tidytext
+- **R**: tidyverse, caret, forecast, lubridate, shiny, ggplot2, tidymodels, randomforest, torch, tidytext, quarto
 - **JavaScript**: Google Apps Script, Google Earth Engine, Google Charts, Plotly.js, Google Sheets API, Firebase
 
 These days I build with Claude Code, alongside Gemini API calls and local models from Hugging Face, and test what I make on both Windows and macOS: what installs cleanly, what a small computer can run, and what each system needs to behave the same way.
@@ -41,6 +46,9 @@ These days I build with Claude Code, alongside Gemini API calls and local models
 Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My MA in Economics added the theory behind the tools:
 - **Applied econometrics**: the linear regression model, its inference and diagnostics, prediction and goodness of fit, indicator variables and heteroskedasticity
 - **Financial econometrics**: ARMA modelling and forecasting, logit and probit models, maximum likelihood, and quantile regression, to look beyond the average effect
+- **Macroeconomic theory**: dynamic general equilibrium models, from household and firm decisions to competitive equilibrium, money and inflation, and real business cycle models solved by computer
+
+Macroeconomics changed how I read data. A trend line or a dashboard shows what moved; a model of households, firms and markets that react to prices and expectations helps explain why, and what could change under a different policy, such as a tax, an interest rate or a shock to productivity. Writing those assumptions down makes them explicit, so they can be checked against the data instead of staying hidden in it. For informed decision-making, that is the difference between extending a trend and asking how people will respond, and it is the bridge I want to build between data, economics and public policy.
 
 ---
 ## 🎓 Education
