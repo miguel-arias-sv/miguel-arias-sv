@@ -20,6 +20,11 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 - How output, consumption, investment, hours and capital respond to a technology shock, and the business-cycle statistics the model produces
 - A page that maps each step to the MATLAB/Dynare workflow, a Quarto website, and automated checks on Windows, macOS and Linux
 
+**[micro-theory-lab](https://github.com/miguel-arias-sv/micro-theory-lab)**: graduate microeconomic theory you can move, in 13 short lessons that follow Jehle and Reny's *Advanced Microeconomic Theory* ([website](https://miguel-arias-sv.github.io/micro-theory-lab/) · [run it in Colab](https://colab.research.google.com/github/miguel-arias-sv/micro-theory-lab/blob/main/notebooks/1-consumer.ipynb)):
+- A live graph in every lesson: sliders on the coefficients redraw indifference curves, cost curves or an Edgeworth box, with Python running in the browser (Shiny and Shinylive), so there is nothing to install
+- The theorems as checks: every formula is tested against Roy's identity, Shephard's lemma, the Slutsky equation, Hotelling's lemma and Walras' law, on Windows, macOS and Linux
+- A Quarto book with a printable PDF, three exercise sets and three Colab notebooks, built around one idea: AI drafts, theory verifies
+
 ---
 ## 🧰 Featured projects
 
@@ -36,7 +41,7 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 </p>
 
 I usually work with Python, R and SQL. I have also used JavaScript across Google products (Apps Script, Google Earth Engine and Google Cloud Platform), and learned the basics in Harvard's CS50.
-- **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, sqlalchemy, transformers, nltk
+- **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, shiny, sqlalchemy, transformers, nltk
 - **R**: tidyverse, caret, forecast, lubridate, shiny, ggplot2, tidymodels, randomforest, torch, tidytext, quarto
 - **JavaScript**: Google Apps Script, Google Earth Engine, Google Charts, Plotly.js, Google Sheets API, Firebase
 
@@ -46,6 +51,7 @@ These days I build with Claude Code, alongside Gemini API calls and local models
 Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My MA in Economics added the theory behind the tools:
 - **Applied econometrics**: the linear regression model, its inference and diagnostics, prediction and goodness of fit, indicator variables and heteroskedasticity
 - **Financial econometrics**: ARMA modelling and forecasting, logit and probit models, maximum likelihood, and quantile regression, to look beyond the average effect
+- **Microeconomic theory**: consumer and producer theory, duality, choice under uncertainty and general equilibrium, the models that tell you whether a demand system or a cost function is consistent at all
 - **Macroeconomic theory**: dynamic general equilibrium models, from household and firm decisions to competitive equilibrium, money and inflation, and real business cycle models solved by computer
 
 Macroeconomics changed how I read data. A trend line or a dashboard shows what moved; a model of households, firms and markets that react to prices and expectations helps explain why, and what could change under a different policy, such as a tax, an interest rate or a shock to productivity. Writing those assumptions down makes them explicit, so they can be checked against the data instead of staying hidden in it. For informed decision-making, that is the difference between extending a trend and asking how people will respond, and it is the bridge I want to build between data, economics and public policy.
