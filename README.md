@@ -15,6 +15,11 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 - Automated checks on Windows, macOS and Linux
 - Double-click launchers and a Colab notebook, so anyone can reproduce the results without setting up Python
 
+**[cchs-rx-income-gradient](https://github.com/miguel-arias-sv/cchs-rx-income-gradient)**: who skips prescriptions because of cost? Graduate research paper on how cost-related prescription non-adherence varies with household income in Canada, using the 2022 Canadian Community Health Survey:
+- Survey-weighted linear probability models on 39,724 adults, with standard errors from Statistics Canada's 1,000 bootstrap weights, step tests across all five income quintiles, and logit, provincial-income and missing-data robustness checks
+- Adults in the lowest income fifth are 9.2 percentage points more likely than those in the highest to skip or delay a prescription because of cost; the gap persists among the insured and is concentrated before age 65, a baseline for evaluating the Pharmacare Act
+- Reproducible without sharing the microdata: numbered Python scripts, every estimate and the chart, and a literature search of 563 screened studies
+
 **[rbc-model-r](https://github.com/miguel-arias-sv/rbc-model-r)**: a real business cycle model of the economy, solved by hand in R, from my graduate coursework in Economics ([website](https://miguel-arias-sv.github.io/rbc-model-r/) · [run it in Colab](https://colab.research.google.com/github/miguel-arias-sv/rbc-model-r/blob/main/notebook/rbc_model.ipynb)):
 - Log-linearized and solved with the method of undetermined coefficients in base R, with no packages; a second method (Blanchard-Kahn) gives the same answer to 15 digits
 - How output, consumption, investment, hours and capital respond to a technology shock, and the business-cycle statistics the model produces
@@ -49,7 +54,7 @@ I usually work with Python, R and SQL. I have also used JavaScript across Google
 These days I build with Claude Code, alongside Gemini API calls and local models from Hugging Face, and test what I make on both Windows and macOS: what installs cleanly, what a small computer can run, and what each system needs to behave the same way.
 
 ### 📊 Quantitative methods
-Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My MA in Economics added the theory behind the tools:
+Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My Graduate Studies in Economics added the theory behind the tools:
 - **Applied econometrics**: the linear regression model, its inference and diagnostics, prediction and goodness of fit, indicator variables and heteroskedasticity
 - **Financial econometrics**: ARMA modelling and forecasting, logit and probit models, maximum likelihood, and quantile regression, to look beyond the average effect
 - **Microeconomic theory**: consumer and producer theory, duality, choice under uncertainty and general equilibrium, the models that tell you whether a demand system or a cost function is consistent at all
@@ -61,7 +66,7 @@ Macroeconomics changed how I read data. A trend line or a dashboard shows what m
 ## 🎓 Education
 - BS in Economics [UCA, El Salvador]
 - MS in Data Science [Immune Technology Institute, Spain; UMECIT, Panama]
-- MA in Economics [University of Windsor, Ontario, Canada]
+- Graduate Studies in Economics [University of Windsor, Ontario, Canada]
 
 ---
 ## 🧑🏽‍💻 Certifications
