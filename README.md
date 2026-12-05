@@ -28,6 +28,7 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 ---
 ## 🧰 Featured projects
 
+- **[toronto-311-equity](https://github.com/miguel-arias-sv/toronto-311-equity)**: who asks the city for help? 1.4 million Toronto 311 service requests compared ward by ward with the 2021 Census ([interactive website](https://miguel-arias-sv.github.io/toronto-311-equity/)). A Python and SQL (DuckDB) pipeline repairs the City's open data files without dropping a row, sorts about 900 request types into five groups and joins them to income, housing and immigration by ward. The website has a ward map, a chart to compare any two traits and a page to explore each ward. Among wards with similar income and housing, those with more recent newcomers report fewer public-space problems, which points to knowing that 311 exists. Automated checks run on Windows, macOS and Linux every month as the City updates the data.
 - **[BetterMarkItDown](https://github.com/miguel-arias-sv/BetterMarkItDown)**: turns scanned and image-heavy PDFs (textbooks, papers, lecture notes) into Markdown, with a vision model reading the pages that have no usable text. It has a Windows installer, works with Gemini or with small local models, and checks the computer's memory before loading one. Testing it on an 8 GB Mac showed which local models a small computer can really run.
 - **[cappy-buddy-ai](https://github.com/miguel-arias-sv/cappy-buddy-ai)**: a tiny pixel capybara that floats on the desktop and shows what your AI agents are doing, even when they go quiet. Written in Rust, built first for Windows and then for macOS.
 
@@ -41,7 +42,7 @@ As research assistant at the University of Windsor, I prepared, tested and docum
 </p>
 
 I usually work with Python, R and SQL. I have also used JavaScript across Google products (Apps Script, Google Earth Engine and Google Cloud Platform), and learned the basics in Harvard's CS50.
-- **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, shiny, sqlalchemy, transformers, nltk
+- **Python**: pandas, numpy, polars, matplotlib, plotnine, statsmodels, duckdb, plotly, scikit-learn, tensorflow, keras, pytorch, jupyter, streamlit, shiny, sqlalchemy, transformers, nltk
 - **R**: tidyverse, caret, forecast, lubridate, shiny, ggplot2, tidymodels, randomforest, torch, tidytext, quarto
 - **JavaScript**: Google Apps Script, Google Earth Engine, Google Charts, Plotly.js, Google Sheets API, Firebase
 
