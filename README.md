@@ -1,6 +1,8 @@
 # Miguel Arias
 📈 Interdisciplinary data enthusiast, specialist with experience in economic analysis, government policy, and applied social research. 
 
+🌐 **Portfolio: [miguel-arias-sv.github.io](https://miguel-arias-sv.github.io/)**, my projects, experience and resume on one page.
+
 🆕 Curating and uploading selected repositories. I might also upload educational material in English and Spanish.
 
 - 🔭 Data-driven professional with a passion for using technology to create fairer societies. 
@@ -75,6 +77,7 @@ Macroeconomics changed how I read data. A trend line or a dashboard shows what m
 
 ---
 ## 📫 Contact
+- 🌐 [Portfolio](https://miguel-arias-sv.github.io/): projects, experience and resume on one page
 - ✉️ Email: miguel.arias.data@gmail.com
 - 🔗 [LinkedIn](https://linkedin.com/in/miguelgarias95): an organized record of my experience
 - 🔗 [Credly](https://www.credly.com/users/miguel-geovanny-arias-rodas/badges/credly): my Google Cloud certifications
