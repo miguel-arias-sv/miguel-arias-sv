@@ -9,6 +9,27 @@
 - 🌱 Interested in AI applications to community problems
 
 ---
+## 💼 Professional experience
+
+I have worked with data in government, research and teaching, first in El Salvador and now in Canada. The common thread is the same: turn scattered data into evidence that people can use to decide.
+
+**Government and public policy, El Salvador**
+- **Director of the Data Office**, Ministry of Agriculture and Livestock (2023–2026): led AI integration, Google Cloud workflows and executive reporting; designed the data governance protocols and the guidelines for responsible use of AI; gave technical advice for a free trade agreement negotiation
+- **Head of Data Analytics**, Bureau of Economic Intelligence, Office of the President (2023): led dashboards, business intelligence pipelines and executive analyses of key sectors of the economy
+- **Data Specialist and Policy Analyst**, Ministry of Economy (2022): macroeconomic analysis, trade reports and dashboards
+
+**Consulting**
+- **Data Consultant**, COATL S.A. de C.V. (2026): advised on automated flows from data collection to storage for AI agents, and cloud-based data solutions
+
+**Research**
+- **Graduate Research Assistant**, University of Windsor (2026): verified the numerical study of a paper on cost sharing and published its replication package (below)
+- **Research Assistant and Data Analyst**, Phoenix Zones Initiative (2020–2022): metrics, dashboards and literature reviews on public health, animal health and human rights
+- **Research Assistant**, U.S. Fulbright research scholarship (2018–2020) and Political Apologies Project, European Research Council (2019): led survey teams using respondent-driven sampling, and cleaned, coded and analyzed the data
+
+**Teaching**
+- **Lecturer** at Kodigo Academy (AI applied to data analytics, 2025–present), Universidad Dr. José Matías Delgado (data analytics, 2025) and Universidad Centroamericana José Simeón Cañas (econometrics, 2024): SQL, R and Python for beginners, regression, time series and panel data, and the foundations of machine learning and language models
+
+---
 ## 📌 Featured academic work
 
 **[coincidence-Shapley-serial](https://github.com/christiantrudeau/coincidence-Shapley-serial)**: replication package for the numerical study in *"On the (non-)coincidence of the serial and Shapley solutions in multi-server queueing and scheduling problems"*, by Sreoshi Banerjee and Christian Trudeau.
@@ -57,10 +78,13 @@ These days I build with Claude Code, alongside Gemini API calls and local models
 
 ### 📊 Quantitative methods
 Trained in statistical analysis, from time series to panel data, I have applied PCA, KNN, Random Forest and other machine learning methods in econometrics, environmental sciences and public health. My Graduate Studies in Economics added the theory behind the tools:
-- **Applied econometrics**: the linear regression model, its inference and diagnostics, prediction and goodness of fit, indicator variables and heteroskedasticity
-- **Financial econometrics**: ARMA modelling and forecasting, logit and probit models, maximum likelihood, and quantile regression, to look beyond the average effect
+- **Regression**: the linear model, its inference and diagnostics, prediction and goodness of fit, indicator variables, heteroskedasticity, and regression with time-series data
+- **Beyond the average and the continuous**: maximum likelihood; logit, probit and ordered probit for yes/no and ranked outcomes; and quantile regression, to look past the average effect
+- **Time series and systems of equations**: ARMA modelling and forecasting; simultaneous equations and two-stage least squares; vector autoregressions, with Granger causality and impulse responses; unit roots, cointegration and error correction; and ARCH/GARCH models of volatility
 - **Microeconomic theory**: consumer and producer theory, duality, choice under uncertainty and general equilibrium, the models that tell you whether a demand system or a cost function is consistent at all
 - **Macroeconomic theory**: dynamic general equilibrium models, from household and firm decisions to competitive equilibrium, money and inflation, and real business cycle models solved by computer
+
+**Machine learning**: my focus is classification, from algorithms such as logistic regression, KNN and Random Forest in scikit-learn to text classification and sentiment analysis with BERT. I also teach the foundations to beginners.
 
 Macroeconomics changed how I read data. A trend line or a dashboard shows what moved; a model of households, firms and markets that react to prices and expectations helps explain why, and what could change under a different policy, such as a tax, an interest rate or a shock to productivity. Writing those assumptions down makes them explicit, so they can be checked against the data instead of staying hidden in it. For informed decision-making, that is the difference between extending a trend and asking how people will respond, and it is the bridge I want to build between data, economics and public policy.
 
@@ -68,6 +92,7 @@ Macroeconomics changed how I read data. A trend line or a dashboard shows what m
 ## 🎓 Education
 - BS in Economics [UCA, El Salvador]
 - MS in Data Science [Immune Technology Institute, Spain; UMECIT, Panama]
+  - Co-authored thesis on how climate affects maize and bean yields in Central America (1990–2020), comparing linear regression, ARIMA, ARIMAX and Random Forest on FAOSTAT and World Bank climate data
 - Graduate Studies in Economics [University of Windsor, Ontario, Canada]
 
 ---
